@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ẩm Thực Lớp 12A9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fffaf0;
+            color: #333;
+        }
+        header {
+            background-color: #b30000;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #b30000;
+        }
+        .food {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #f5f5f5;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<style>
+/* NỀN TẾT */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left, #ffd70066, transparent 40%),
+        radial-gradient(circle at bottom right, #ffcc0066, transparent 40%),
+        linear-gradient(180deg, #a80000, #ff3d3d, #fff2cc);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    color: #4a1c1c;
+}
+
+/* HEADER ÁNH VÀNG */
+header {
+    background: linear-gradient(90deg, #a80000, #d40000, #ffcc00);
+    color: #fffbe6;
+    text-align: center;
+    padding: 30px 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+header h1 {
+    text-shadow: 0 0 10px rgba(255,215,0,0.9);
+}
+
+/* KHUNG NỘI DUNG */
+section, .food {
+    background: rgba(255,255,255,0.94);
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* HOA RƠI */
+.flower {
+    position: fixed;
+    top: -50px;
+    font-size: 22px;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0.2;
+    }
+}
+
+/* LẤP LÁNH ÁNH KIM */
+.sparkle {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    background: gold;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: sparkle 2s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 9998;
+}
+
+@keyframes sparkle {
+    0% { transform: scale(0.5); opacity: 0.3; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(0.5); opacity: 0.3; }
+}
+</style>
+
+<script>
+// HOA MAI & HOA ĐÀO
+const flowers = ["🌸", "🌼"];
+for (let i = 0; i < 25; i++) {
+    const f = document.createElement("div");
+    f.className = "flower";
+    f.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.animationDuration = 5 + Math.random() * 5 + "s";
+    f.style.fontSize = 18 + Math.random() * 18 + "px";
+    document.body.appendChild(f);
+}
+
+// ÁNH KIM LẤP LÁNH
+for (let i = 0; i < 20; i++) {
+    const s = document.createElement("div");
+    s.className = "sparkle";
+    s.style.left = Math.random() * 100 + "vw";
+    s.style.top = Math.random() * 100 + "vh";
+    s.style.animationDelay = Math.random() * 2 + "s";
+    document.body.appendChild(s);
+}
+</script>
+
+<header>
+    <h1>🍜 LỘC XUÂN CÁT 🍜</h1>
+    <p>Ẩm Thực Lớp 12A9 ăn là dính 💖 💖 💖</p>
+</header>
+
+<section>
+    <h2>🌸 Giới thiệu</h2>
+    <p>
+        Lớp 12A9 không chỉ nổi bật bởi tinh thần đoàn kết mà còn bởi
+        những món ăn đậm chất tuổi học trò. Mỗi món là một kỷ niệm,
+        mỗi hương vị là một phần thanh xuân.
+    </p>
+</section>
+
+<section>
+    <h2>🍽️ Các món tiêu biểu</h2>
+
+    <div class="food">
+        <h3>Hột gà nướng🥚 </h3>
+        <p>Hương thơm ngào ngạt,đậm đà tình quê .</p>
+        <p>Giá: 7.000đ</p>
+    </div>
+
+    <div class="food">
+        <h3>🧋 nước sâm nhà làm</h3>
+        <p>Thanh mát, ngọt dịu, uống là ghiền.</p>
+        <p>Giá:5.000đ/ly </p>
+    </div>
+
+    <div class="food">
+        <h3>Bánh trứng cút</h3>
+        <p>Ăn là dính, nước chấm siêu cuốn.</p>
+        <p>Giá: 15.000đ/5 bánh </p>
+    </div>
+
+    <style>
+/* KHUNG COMBO */
+.combo {
+    position: relative;
+    border: 2px solid gold;
+    box-shadow: 0 0 12px rgba(255,215,0,0.6);
+    animation: comboPop 1s ease;
+}
+
+/* HIỆU ỨNG XUẤT HIỆN */
+@keyframes comboPop {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* HOVER NỔI */
+.combo:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 0 20px rgba(255,215,0,0.9);
+    transition: 0.3s;
+}
+
+/* NHÃN BÁN CHẠY */
+.hot {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: linear-gradient(45deg, #ffcc00, #ff6600);
+    color: #a80000;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px gold; }
+    to { box-shadow: 0 0 15px gold; }
+}
+
+/* RUNG NHẸ */
+.shake {
+    animation: shake 3s infinite;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    95% { transform: translateX(0); }
+    97% { transform: translateX(-2px); }
+    99% { transform: translateX(2px); }
+}
+</style>
+
+<section>
+    <h2>🍱 Combo Ưu Đãi Đặc Biệt</h2>
+
+    <div class="food combo">
+        <h3>🥚 Combo 1 – Nhẹ nhàng</h3>
+        <p>Hột gà + Nước sâm</p>
+        <p><strong>Giá: 12.000đ</strong></p>
+    </div>
+
+    <div class="food combo shake">
+        <h3>🥚🥞 Combo 2 – Đủ năng lượng</h3>
+        <p>Bánh trứng cút + Nước sâm</p>
+        <p><strong>Giá: 20.000đ</strong></p>
+    </div>
+
+    <div class="food combo shake">
+        <span class="hot">🔥 BÁN CHẠY</span>
+        <h3>🔥 Combo 3 – Siêu no</h3>
+        <p>Hột gà nướng + Bánh trứng cút + Nước sâm</p>
+        <p><strong>Giá: 25.000đ</strong></p>
+    </div>
+</section>
+
+
+</section>
+
+<footer>
+    <p>💖 12A9 – Thanh xuân là để nhớ 💖</p>
+    <P> CRE: HỒNG PHÚC </P>
+</footer>
+
+</body>
+</html>
